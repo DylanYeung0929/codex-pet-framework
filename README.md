@@ -109,7 +109,7 @@ petctl.sh          宠物进程控制：start / stop / restart / show / status
 build_assets.py    精灵表切帧工具（生成 assets/manifest.json 与逐帧 PNG）
 build.sh           构建脚本
 config.json        上下文窗口、余额预警与工具超时阈值
-LICENSE            MIT
+LICENSE            MITNC-1.1
 source/            放置 atlas.webp（不入库）
 ```
 
@@ -214,4 +214,12 @@ nohup ~/.claude/pet/bin/CodexPet >/dev/null 2>&1 & disown
 
 ## 许可证
 
-[MIT](LICENSE)
+[MITNC-1.1](LICENSE)
+
+本仓库中由 DylanYeung0929 有权重新授权的原创内容采用 [MITNC-1.1](LICENSE)。第三方代码、依赖、合作成果、数据集、赛题、游戏内容、图片、字体和其他素材仍适用各自的原有许可与权利声明。MITNC-1.1 是源代码可用许可证，不是 OSI 认可的开源许可证。
+
+Original material in this repository that DylanYeung0929 has the right to relicense is available under [MITNC-1.1](LICENSE). Third-party code, dependencies, jointly authored works, datasets, problem statements, game content, images, fonts and other assets remain subject to their own licenses and rights. MITNC-1.1 is source-available, not an OSI-approved open-source license.
+
+此前按 [MIT 许可证发布的版本](https://github.com/DylanYeung0929/codex-pet-framework/blob/e0ca174eefac0b29761d47556074ae4bc3e559b8/LICENSE)仍受其原有许可约束；本次变更不撤销既有授权。
+
+Previously released versions under the [MIT License](https://github.com/DylanYeung0929/codex-pet-framework/blob/e0ca174eefac0b29761d47556074ae4bc3e559b8/LICENSE) remain subject to their original terms; existing grants are not revoked.
